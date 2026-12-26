@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-25T07:54:56.441800Z",
+  "timestamp": "2026-12-26T07:37:10.868411Z",
   "n_assets": 124,
   "n_events": 13,
-  "n_rows": 10886,
+  "n_rows": 10887,
   "fred_failures": [],
   "schema_version": 2,
   "pipeline_mode": "generated",
-  "as_of": "2026-12-25",
-  "live_snapshot_date": "2026-12-25",
+  "as_of": "2026-12-26",
+  "live_snapshot_date": "2026-12-26",
   "live_snapshot_day0": "2026-02-28"
 }
